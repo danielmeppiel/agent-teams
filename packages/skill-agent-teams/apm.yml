@@ -1,0 +1,6 @@
+name: skill-agent-teams
+version: 1.0.0
+description: Meta-skill that teaches agents how to design and build agent team packages — composable .agent.md subagents orchestrated by a SKILL.md deliberation protocol.
+author: danielmeppiel
+license: MIT
+type: skill

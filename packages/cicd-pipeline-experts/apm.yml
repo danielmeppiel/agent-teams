@@ -1,0 +1,5 @@
+name: cicd-pipeline-experts
+version: 1.0.0
+description: Expert panel agents for CI/CD pipeline architecture, reliability assessment, and security hardening
+author: danielmeppiel
+license: MIT

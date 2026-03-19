@@ -1,0 +1,6 @@
+name: org-influence-panel
+version: 1.0.0
+description: Strategic advisory panel for navigating organizational influence in matrixed organizations. Three expert agents (org politics, GTM strategy, persuasion) plus a procedural skill for driving cross-team conversations.
+author: danielmeppiel
+license: MIT
+type: hybrid
